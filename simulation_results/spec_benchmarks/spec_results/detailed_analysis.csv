@@ -1,0 +1,6 @@
+Benchmark,Execution_Time_s,CPI,Instructions,L1D_Miss_Rate,L1I_Miss_Rate,L2_Miss_Rate,L1D_Accesses,L1I_Accesses,L2_Accesses
+bzip,,1.691166,,,,,,,
+mcf,,1.283237,,,,,,,
+hmmer,,1.281538,,,,,,,
+sjeng,,10.394901,,,,,,,
+lbm,,3.464812,,,,,,,
